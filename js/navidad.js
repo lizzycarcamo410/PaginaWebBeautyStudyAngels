@@ -82,7 +82,7 @@ function createSnowflake() {
 
     snowflake.style.animationDuration = duration + "s";
 
-    snowflake.style.opacity = Math.random() * 0.4 + 0.3;
+    snowflake.style.opacity = String(Math.random() * 0.4 + 0.3);
 
     document.body.appendChild(snowflake);
 
