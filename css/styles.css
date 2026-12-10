@@ -914,24 +914,62 @@ a {
 
 @media (max-width: 760px) {
 
+    /* PRESENTACIÓN DEL SALÓN */
+    .about-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "contenido"
+            "imagen";
+        gap: 40px;
+        padding: 60px 8%;
+    }
+
+    .about-content {
+        grid-area: contenido;
+        text-align: center;
+    }
+
+    .about-image {
+        grid-area: imagen;
+        height: 280px;
+    }
+
+    .about-content .gold-line {
+        margin: 22px auto;
+    }
+
+    .about-content h2,
+    .stylist-content h2 {
+        font-size: 38px;
+    }
+
+    /* FILOSOFÍA */
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-section h2,
+    .about-invitation h2 {
+        font-size: 34px;
+    }
+
+    /* PRESENTACIÓN DE LA ESTILISTA */
     .stylist-section {
         padding: 65px 8%;
     }
 
     .stylist-container {
-        display: flex;
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 45px;
     }
 
-    .stylist-content {
-        order: 1;
-        text-align: center;
+    .stylist-photo-container {
+        max-width: 300px;
     }
 
-    .stylist-photo-container {
-        order: 2;
-        max-width: 300px;
+    .stylist-content {
+        text-align: center;
     }
 
     .stylist-content h2 {
