@@ -777,24 +777,10 @@ a {
     color: var(--text-light);
 }
 
-/* FOTOGRAFÍA Y PRESENTACIÓN DE LA ESTILISTA EN LA PORTADA */
+/* VERSIÓN MÓVIL: ESTILISTA DENTRO DE LA PORTADA (SE ACTIVA EN EL RESPONSIVE) */
 
-.about-hero-photo {
-    margin: 55px auto 20px;
-}
-
-.about-hero .stylist-name {
-    max-width: 410px;
-    margin: 30px auto 0;
-}
-
-.about-hero .stylist-content {
-    margin-top: 45px;
-    text-align: center;
-}
-
-.about-hero .stylist-content .gold-line {
-    margin: 25px auto;
+.about-hero-stylist-mobile {
+    display: none;
 }
 
 /* PRESENTACIÓN */
@@ -1129,6 +1115,28 @@ a {
 /* RESPONSIVE */
 
 @media (max-width: 760px) {
+
+    /* En celular la estilista se muestra dentro de la portada */
+    .stylist-section {
+        display: none;
+    }
+
+    .about-hero-stylist-mobile {
+        display: block;
+    }
+
+    .about-hero-stylist-mobile .stylist-photo-container {
+        margin-top: 45px;
+    }
+
+    .about-hero-stylist-mobile .stylist-name {
+        max-width: 300px;
+        margin: 25px auto 0;
+    }
+
+    .about-hero-stylist-mobile .stylist-content {
+        margin-top: 35px;
+    }
 
     .stylist-section {
         padding: 65px 8%;
