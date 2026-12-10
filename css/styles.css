@@ -2064,3 +2064,41 @@ a {
     }
 }
 
+
+/* =================================
+   PANTALLA PROMOCIONES
+================================ */
+
+/* Conserva el espacio del contenido retirado */
+
+.promo-empty-space {
+    min-height: 236px;
+}
+
+@media (max-width: 760px) {
+    .promo-empty-space {
+        min-height: 253px;
+    }
+}
+
+@media (max-width: 480px) {
+    .promo-empty-space {
+        min-height: 292px;
+    }
+}
+
+/* =================================
+   PANTALLA GALERÍA
+================================ */
+
+/* Conserva el espacio del contenido retirado */
+
+.gallery-empty-space {
+    min-height: clamp(193px, calc(343px - 15vw), 229px);
+}
+
+@media (max-width: 760px) {
+    .gallery-empty-space {
+        min-height: clamp(229px, calc(389px - 21vw), 307px);
+    }
+}
