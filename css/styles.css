@@ -71,9 +71,26 @@ a {
 }
 
 .logo {
-    width: 62px;
-    height: 62px;
+    width: 72px;
+    height: 72px;
     object-fit: contain;
+}
+
+/* Logo más grande sin mover el resto del encabezado */
+@media (min-width: 980px) {
+
+    .header .header-container {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .logo {
+        width: 96px;
+        height: 96px;
+        margin: 0;
+        transform: scale(1.35);
+        clip-path: inset(18%);
+    }
 }
 
 .brand-name {
@@ -505,8 +522,8 @@ a {
     }
 
     .logo {
-        width: 52px;
-        height: 52px;
+        width: 60px;
+        height: 60px;
     }
 
     .brand-name {
@@ -667,7 +684,61 @@ a {
 .ball-three {
     left: 94%;
     top: 15px;
-    transform: scale(.7);
+    scale: .7;
+}
+
+.ball-four {
+    left: 9%;
+    top: 22px;
+    scale: .55;
+}
+
+.ball-five {
+    left: 90%;
+    top: 125px;
+    scale: .5;
+}
+
+.ball-six {
+    left: 79%;
+    top: 12px;
+    scale: .42;
+}
+
+/* Balanceo suave de las esferas */
+.christmas-ball {
+    transform-origin: 50% -38px;
+    animation: ballSway 7s ease-in-out infinite;
+}
+
+.ball-two {
+    animation-delay: -1.8s;
+}
+
+.ball-three {
+    animation-delay: -3.4s;
+}
+
+.ball-four {
+    animation-delay: -2.6s;
+}
+
+.ball-five {
+    animation-delay: -4.8s;
+}
+
+.ball-six {
+    animation-delay: -1.1s;
+}
+
+@keyframes ballSway {
+    0%, 100% {
+        transform: rotate(-2.5deg);
+    }
+
+    50% {
+        transform: rotate(2.5deg);
+    }
 }
 
 /* Destellos */
@@ -686,6 +757,74 @@ a {
     50% {
         opacity: 1;
         transform: scale(1.2);
+    }
+}
+
+/* Guirnalda de luces bajo el encabezado */
+.header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 8px;
+    background-image: radial-gradient(circle, #F1E3B0 0 1.7px, transparent 2.3px);
+    background-size: 20px 8px;
+    background-position: center;
+    pointer-events: none;
+    filter: drop-shadow(0 0 3px #E8D59F);
+    animation: garlandGlow 4s ease-in-out infinite;
+}
+
+@keyframes garlandGlow {
+    0%, 100% {
+        opacity: .45;
+    }
+
+    50% {
+        opacity: .9;
+    }
+}
+
+/* Copitos junto a los subtítulos */
+.section-subtitle::before,
+.section-subtitle::after {
+    content: "❄";
+    font-size: .8em;
+    margin: 0 7px;
+    opacity: .55;
+}
+
+/* Detalle navideño en el pie de página */
+.footer::before {
+    content: "❄ ✦ ❄";
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 9px;
+    opacity: .8;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 760px) {
+
+    .ball-four,
+    .ball-five,
+    .ball-six {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .snowflake {
+        display: none;
+    }
+
+    .christmas-ball,
+    .christmas-star,
+    .header::after {
+        animation: none;
     }
 }
 
@@ -2088,7 +2227,7 @@ a {
 }
 
 /* =================================
-   PANTALLA GALER�A
+   PANTALLA GALERÍA
 ================================ */
 
 /* Conserva el espacio del contenido retirado */

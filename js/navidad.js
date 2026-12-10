@@ -13,7 +13,7 @@ document.body.appendChild(christmasDecor);
 
 // Esferas doradas
 
-["ball-one", "ball-two", "ball-three"].forEach(position => {
+["ball-one", "ball-two", "ball-three", "ball-four", "ball-five", "ball-six"].forEach(position => {
 
     const ball = document.createElement("span");
 
@@ -26,11 +26,18 @@ document.body.appendChild(christmasDecor);
 // Destellos decorativos fijos
 
 const starPositions = [
-    { left: "8%", top: "120px" },
-    { left: "88%", top: "95px" },
-    { left: "96%", top: "180px" },
-    { left: "4%", top: "260px" },
-    { left: "75%", top: "70px" }
+    { left: "5%", top: "120px" },
+    { left: "17%", top: "70px" },
+    { left: "30%", top: "150px" },
+    { left: "44%", top: "95px" },
+    { left: "58%", top: "175px" },
+    { left: "72%", top: "65px" },
+    { left: "85%", top: "115px" },
+    { left: "95%", top: "210px" },
+    { left: "3%", top: "42%" },
+    { left: "97%", top: "56%" },
+    { left: "6%", top: "74%" },
+    { left: "93%", top: "85%" }
 ];
 
 starPositions.forEach(position => {
@@ -43,6 +50,8 @@ starPositions.forEach(position => {
 
     star.style.left = position.left;
     star.style.top = position.top;
+    star.style.fontSize = (Math.random() * 6 + 10) + "px";
+    star.style.animationDelay = (Math.random() * 2.5).toFixed(1) + "s";
 
     christmasDecor.appendChild(star);
 
@@ -66,13 +75,14 @@ function createSnowflake() {
     snowflake.style.fontSize =
         (Math.random() * 10 + 9) + "px";
 
-    snowflake.style.color = "#C6A46A";
+    snowflake.style.color =
+        Math.random() < 0.75 ? "#C6A46A" : "#FFFFFF";
 
     const duration = Math.random() * 5 + 8;
 
     snowflake.style.animationDuration = duration + "s";
 
-    snowflake.style.opacity = Math.random() * 0.5 + 0.3;
+    snowflake.style.opacity = Math.random() * 0.4 + 0.3;
 
     document.body.appendChild(snowflake);
 
@@ -84,6 +94,6 @@ function createSnowflake() {
 
 // Generar nieve sin saturar la pantalla
 
-setInterval(createSnowflake, 800);
+setInterval(createSnowflake, 650);
 
 
