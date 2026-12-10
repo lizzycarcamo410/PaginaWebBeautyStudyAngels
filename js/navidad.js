@@ -3,34 +3,38 @@
    NAVIDAD BEAUTY STUDY ANGEL'S
 ================================= */
 
-// Crear decoración navideña
-
+// CONTENEDOR DE DECORACIÓN
 const christmasDecor = document.createElement("div");
-
 christmasDecor.classList.add("christmas-decor");
-
 document.body.appendChild(christmasDecor);
 
-// Esferas doradas
-
-["ball-one", "ball-two", "ball-three"].forEach(position => {
+// ESFERAS DORADAS
+[
+    "ball-one",
+    "ball-two",
+    "ball-three",
+    "ball-four",
+    "ball-five"
+].forEach(position => {
 
     const ball = document.createElement("span");
-
     ball.classList.add("christmas-ball", position);
-
     christmasDecor.appendChild(ball);
 
 });
 
-// Destellos decorativos fijos
-
+// DESTELLOS DECORATIVOS
 const starPositions = [
     { left: "8%", top: "120px" },
     { left: "88%", top: "95px" },
     { left: "96%", top: "180px" },
     { left: "4%", top: "260px" },
-    { left: "75%", top: "70px" }
+    { left: "75%", top: "70px" },
+    { left: "15%", top: "48%" },
+    { left: "92%", top: "55%" },
+    { left: "6%", top: "78%" },
+    { left: "85%", top: "85%" },
+    { left: "50%", top: "92%" }
 ];
 
 starPositions.forEach(position => {
@@ -38,7 +42,6 @@ starPositions.forEach(position => {
     const star = document.createElement("span");
 
     star.classList.add("christmas-star");
-
     star.textContent = "✧";
 
     star.style.left = position.left;
@@ -48,8 +51,7 @@ starPositions.forEach(position => {
 
 });
 
-// Copos de nieve dorados
-
+// COPOS Y DESTELLOS DORADOS
 const snowSymbols = ["❄", "❅", "✧", "✦"];
 
 function createSnowflake() {
@@ -82,8 +84,7 @@ function createSnowflake() {
 
 }
 
-// Generar nieve sin saturar la pantalla
-
+// GENERAR NIEVE
 setInterval(createSnowflake, 800);
 
 
