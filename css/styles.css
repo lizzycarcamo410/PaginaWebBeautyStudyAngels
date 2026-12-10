@@ -2227,11 +2227,7 @@ a {
 }
 
 /* =================================
-<<<<<<< HEAD
    PANTALLA GALERÍA
-=======
-   PANTALLA GALER�A
->>>>>>> c0476c0952bff5044d268956eb9ed85cd39655a6
 ================================ */
 
 /* Conserva el espacio del contenido retirado */
@@ -2244,85 +2240,4 @@ a {
     .gallery-empty-space {
         min-height: clamp(229px, calc(389px - 21vw), 307px);
     }
-}
-
-
-/* =================================
-   DETALLES NAVIDEÑOS ADICIONALES
-================================= */
-
-/* Guirnalda dorada superior */
-.christmas-decor::before {
-    content: "";
-    position: absolute;
-    top: -45px;
-    left: 8%;
-    width: 84%;
-    height: 100px;
-    border-bottom: 1px solid #C6A46A;
-    border-radius: 0 0 50% 50%;
-    opacity: 0.55;
-}
-
-/* Esferas adicionales */
-.ball-four {
-    left: 12%;
-    top: 18px;
-    transform: scale(.65);
-}
-
-.ball-five {
-    left: 83%;
-    top: 30px;
-    transform: scale(.8);
-}
-
-/* Destellos más delicados */
-.christmas-star {
-    font-size: 17px;
-    text-shadow: 0 0 8px #C6A46A88;
-}
-
-/* Algunas estrellas más pequeñas */
-.christmas-star:nth-of-type(even) {
-    font-size: 12px;
-}
-
-/* Decoración inferior dorada */
-.christmas-decor::after {
-    content: "✧                         ✦                         ✧";
-    position: absolute;
-    bottom: 12px;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    color: #C6A46A;
-    font-size: 17px;
-    letter-spacing: 22px;
-    opacity: 0.45;
-}
-
-/* Ajustes para móviles */
-@media (max-width: 760px) {
-
-    .christmas-decor::before {
-        left: 5%;
-        width: 90%;
-        height: 75px;
-    }
-
-    .christmas-ball {
-        width: 11px;
-        height: 11px;
-    }
-
-    .christmas-star {
-        font-size: 13px;
-    }
-
-    .christmas-decor::after {
-        font-size: 12px;
-        letter-spacing: 10px;
-    }
-
 }

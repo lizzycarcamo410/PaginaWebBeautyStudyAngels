@@ -3,35 +3,29 @@
    NAVIDAD BEAUTY STUDY ANGEL'S
 ================================= */
 
-// CONTENEDOR DE DECORACIÓN
+// Crear decoración navideña
+
 const christmasDecor = document.createElement("div");
+
 christmasDecor.classList.add("christmas-decor");
+
 document.body.appendChild(christmasDecor);
 
-<<<<<<< HEAD
 // Esferas doradas
 
 ["ball-one", "ball-two", "ball-three", "ball-four", "ball-five", "ball-six"].forEach(position => {
-=======
-// ESFERAS DORADAS
-[
-    "ball-one",
-    "ball-two",
-    "ball-three",
-    "ball-four",
-    "ball-five"
-].forEach(position => {
->>>>>>> c0476c0952bff5044d268956eb9ed85cd39655a6
 
     const ball = document.createElement("span");
+
     ball.classList.add("christmas-ball", position);
+
     christmasDecor.appendChild(ball);
 
 });
 
-// DESTELLOS DECORATIVOS
+// Destellos decorativos fijos
+
 const starPositions = [
-<<<<<<< HEAD
     { left: "5%", top: "120px" },
     { left: "17%", top: "70px" },
     { left: "30%", top: "150px" },
@@ -44,18 +38,6 @@ const starPositions = [
     { left: "97%", top: "56%" },
     { left: "6%", top: "74%" },
     { left: "93%", top: "85%" }
-=======
-    { left: "8%", top: "120px" },
-    { left: "88%", top: "95px" },
-    { left: "96%", top: "180px" },
-    { left: "4%", top: "260px" },
-    { left: "75%", top: "70px" },
-    { left: "15%", top: "48%" },
-    { left: "92%", top: "55%" },
-    { left: "6%", top: "78%" },
-    { left: "85%", top: "85%" },
-    { left: "50%", top: "92%" }
->>>>>>> c0476c0952bff5044d268956eb9ed85cd39655a6
 ];
 
 starPositions.forEach(position => {
@@ -63,6 +45,7 @@ starPositions.forEach(position => {
     const star = document.createElement("span");
 
     star.classList.add("christmas-star");
+
     star.textContent = "✧";
 
     star.style.left = position.left;
@@ -74,7 +57,8 @@ starPositions.forEach(position => {
 
 });
 
-// COPOS Y DESTELLOS DORADOS
+// Copos de nieve dorados
+
 const snowSymbols = ["❄", "❅", "✧", "✦"];
 
 function createSnowflake() {
@@ -108,13 +92,8 @@ function createSnowflake() {
 
 }
 
-<<<<<<< HEAD
 // Generar nieve sin saturar la pantalla
 
 setInterval(createSnowflake, 650);
-=======
-// GENERAR NIEVE
-setInterval(createSnowflake, 800);
->>>>>>> c0476c0952bff5044d268956eb9ed85cd39655a6
 
 
